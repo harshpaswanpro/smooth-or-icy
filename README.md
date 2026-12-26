@@ -12,7 +12,7 @@ Fresh ice cream has very small ice crystals. Every time it gets a little warmer,
 
 ## Why I made it
 
-In December 2026 I read that [an Indian ice cream maker raised money for more factory capacity and a stronger cold chain](https://www.dealstreetasia.com/stories/sofina-hocco-504872). I wondered which link of a cold chain deserves the money first. I do not know the temperatures or trips of any real company.
+In December 2026 I read that [an Indian ice cream maker raised money for more factory capacity and a stronger cold chain](https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina). I wondered which link of a cold chain deserves the money first. I do not know the temperatures or trips of any real company.
 
 ## What it found
 
