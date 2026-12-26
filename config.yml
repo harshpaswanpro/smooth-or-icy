@@ -1,0 +1,19 @@
+# The life of a tub of ice cream between the factory and a customer. The shelf life row is published, the rest are my guesses.
+life:                # weeks until a taste panel calls the ice cream icy, at three steady temperatures (Labuza and Fu)
+  temp: [-25, -20, -10]
+  weeks: [40, 10, 1]
+size: [25, 50]       # mean ice crystal in micrometres: fresh, and when people start to notice it
+shops: 120
+tubs: 20             # tubs followed for each shop
+legs:                # temperature (mean, spread between trips) and days (mean, spread as a share)
+  store: {name: Factory cold store, temp: [-25, 0.8], days: [18, 0.35]}
+  truck: {name: Long truck, temp: [-19, 1.6], days: [1.5, 0.3]}
+  city: {name: City cold room, temp: [-20.5, 1.2], days: [9, 0.4]}
+  van: {name: Delivery van, temp: [-12, 2.0], days: [0.35, 0.3]}
+  shop: {name: Shop freezer, temp: [-17, 2.6], days: [16, 0.45]}
+  ride: {name: Ride home, temp: [-7, 1.5], days: [0.03, 0.3]}
+swing: 3             # the shop freezer goes up and down by this much every day
+cuts: 1.2            # power cuts in a shop per week, each about 3 hours, during which it warms to -8
+colder: 5            # degrees colder in trucks and vans, for the rule that buys better cooling there
+fixed: 20            # of the 120 shop freezers can be repaired, for the rule that repairs
+repaired: -20        # their temperature after the repair
